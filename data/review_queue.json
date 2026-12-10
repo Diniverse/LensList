@@ -20,10 +20,10 @@
       "fellowship",
       "documentary"
     ],
-    "discovered_at": "2026-12-09T21:06:43Z",
+    "discovered_at": "2026-12-10T22:51:11Z",
     "fee_status": "unverified",
     "fee_evidence": null,
-    "last_verified": "2026-12-09T21:06:47Z",
+    "last_verified": "2026-12-10T22:51:18Z",
     "status": "review",
     "fingerprint": "29f2432ef8623b9f",
     "review_reasons": [
@@ -52,10 +52,10 @@
       "fellowship",
       "documentary"
     ],
-    "discovered_at": "2026-12-09T21:06:43Z",
+    "discovered_at": "2026-12-10T22:51:11Z",
     "fee_status": "confirmed-free",
     "fee_evidence": "llows will be selected by an international jury and announced at the CatchLight Visual Storytelling Summit in May 2026. Applications are free and open to all nationalities. More information at catchlight.io/global . From the project, “From the Ashes, I Rose.” ©",
-    "last_verified": "2026-12-09T21:06:47Z",
+    "last_verified": "2026-12-10T22:51:18Z",
     "status": "review",
     "fingerprint": "682666fe521ec533",
     "review_reasons": [
@@ -63,7 +63,7 @@
     ]
   },
   {
-    "id": "magnum-foundation-news-2",
+    "id": "magnum-foundation-news-3",
     "title": "Magnum Foundation Grantees Shortlisted for Paris Photo–Aperture PhotoBook Awards",
     "organization": "Magnum Foundation",
     "category": "Open call",
@@ -83,10 +83,10 @@
       "reporting",
       "fellowship"
     ],
-    "discovered_at": "2026-12-09T21:06:44Z",
+    "discovered_at": "2026-12-10T22:51:12Z",
     "fee_status": "unverified",
     "fee_evidence": null,
-    "last_verified": "2026-12-09T21:06:47Z",
+    "last_verified": "2026-12-10T22:51:18Z",
     "status": "review",
     "fingerprint": "b8c708b5a984e1a6",
     "review_reasons": [
@@ -95,7 +95,7 @@
     ]
   },
   {
-    "id": "magnum-foundation-news-6",
+    "id": "magnum-foundation-news-7",
     "title": "Announcing the 2026 Counter Histories: Puerto Rico Fellows",
     "organization": "Magnum Foundation",
     "category": "Open call",
@@ -115,10 +115,10 @@
       "reporting",
       "fellowship"
     ],
-    "discovered_at": "2026-12-09T21:06:44Z",
+    "discovered_at": "2026-12-10T22:51:12Z",
     "fee_status": "unverified",
     "fee_evidence": null,
-    "last_verified": "2026-12-09T21:06:47Z",
+    "last_verified": "2026-12-10T22:51:18Z",
     "status": "review",
     "fingerprint": "abb5be2c0b7e381b",
     "review_reasons": [
@@ -127,7 +127,7 @@
     ]
   },
   {
-    "id": "magnum-foundation-news-8",
+    "id": "magnum-foundation-news-9",
     "title": "Announcing the 2026 Inge Morath Award",
     "organization": "Magnum Foundation",
     "category": "Open call",
@@ -147,10 +147,10 @@
       "reporting",
       "fellowship"
     ],
-    "discovered_at": "2026-12-09T21:06:45Z",
+    "discovered_at": "2026-12-10T22:51:13Z",
     "fee_status": "unverified",
     "fee_evidence": null,
-    "last_verified": "2026-12-09T21:06:47Z",
+    "last_verified": "2026-12-10T22:51:18Z",
     "status": "review",
     "fingerprint": "3a441120adada2e1",
     "review_reasons": [
@@ -159,7 +159,7 @@
     ]
   },
   {
-    "id": "magnum-foundation-news-9",
+    "id": "magnum-foundation-news-10",
     "title": "One World, One Game: Communities Celebrate the World Cup in NYC",
     "organization": "Magnum Foundation",
     "category": "Open call",
@@ -179,10 +179,10 @@
       "reporting",
       "fellowship"
     ],
-    "discovered_at": "2026-12-09T21:06:45Z",
+    "discovered_at": "2026-12-10T22:51:13Z",
     "fee_status": "unverified",
     "fee_evidence": null,
-    "last_verified": "2026-12-09T21:06:47Z",
+    "last_verified": "2026-12-10T22:51:18Z",
     "status": "review",
     "fingerprint": "c8921928dc1d9448",
     "review_reasons": [
@@ -191,7 +191,7 @@
     ]
   },
   {
-    "id": "magnum-foundation-news-10",
+    "id": "magnum-foundation-news-11",
     "title": "Magnum Foundation at the 2026 Rencontres d’Arles",
     "organization": "Magnum Foundation",
     "category": "Open call",
@@ -211,10 +211,10 @@
       "reporting",
       "fellowship"
     ],
-    "discovered_at": "2026-12-09T21:06:45Z",
+    "discovered_at": "2026-12-10T22:51:13Z",
     "fee_status": "unverified",
     "fee_evidence": null,
-    "last_verified": "2026-12-09T21:06:47Z",
+    "last_verified": "2026-12-10T22:51:18Z",
     "status": "review",
     "fingerprint": "dc1cb385e6d69be4",
     "review_reasons": [
@@ -223,7 +223,7 @@
     ]
   },
   {
-    "id": "magnum-foundation-news-15",
+    "id": "magnum-foundation-news-16",
     "title": "New Exhibition: “Living in Sanctuary” at Baxter St. at the Camera Club of New York",
     "organization": "Magnum Foundation",
     "category": "Open call",
@@ -243,44 +243,12 @@
       "reporting",
       "fellowship"
     ],
-    "discovered_at": "2026-12-09T21:06:46Z",
+    "discovered_at": "2026-12-10T22:51:13Z",
     "fee_status": "unverified",
     "fee_evidence": null,
-    "last_verified": "2026-12-09T21:06:47Z",
+    "last_verified": "2026-12-10T22:51:18Z",
     "status": "review",
     "fingerprint": "fe758766fc87b8b4",
-    "review_reasons": [
-      "mandatory fee not conclusively ruled out",
-      "opening or deadline not confirmed"
-    ]
-  },
-  {
-    "id": "magnum-foundation-news-19",
-    "title": "Announcing the 2026-27 Arab Documentary Photography Program Grantees",
-    "organization": "Magnum Foundation",
-    "category": "Open call",
-    "location": "Varies by programme",
-    "geography": "International",
-    "deadline": null,
-    "rolling": false,
-    "eligibility": "Varies by programme; some calls are regional.",
-    "compensation": "Varies by programme.",
-    "copyright_terms": "Verify the current official call.",
-    "publication_costs": "Verify the current official call.",
-    "source_url": "https://www.magnumfoundation.org/news/2026-adpp-grants-announcement",
-    "verification_url": "https://www.magnumfoundation.org/news/2026-adpp-grants-announcement",
-    "summary": "Announcing the 2026-27 Arab Documentary Photography Program Grantees — Magnum Foundation Expanding creativity and diversity in visual storytelling Announcing the 2026-27 Arab Documentary Photography Program Grantees Metche Jaafar The Arab Fund for Arts and Culture , the Prince Claus Fund and the Magnum Foundation are pleased to announce the ten photographers",
-    "tags": [
-      "documentary",
-      "reporting",
-      "fellowship"
-    ],
-    "discovered_at": "2026-12-09T21:06:46Z",
-    "fee_status": "unverified",
-    "fee_evidence": null,
-    "last_verified": "2026-12-09T21:06:47Z",
-    "status": "review",
-    "fingerprint": "2d2574ed0a210ed1",
     "review_reasons": [
       "mandatory fee not conclusively ruled out",
       "opening or deadline not confirmed"
@@ -301,16 +269,16 @@
     "publication_costs": "Verify the current call terms.",
     "source_url": "https://www.vogue.com/photovogue",
     "verification_url": "https://www.vogue.com/photovogue",
-    "summary": "PhotoVogue Skip to main content Your All Access Pass GET THE APP PhotoVogue Connecting artists, community and commerce through Condé Nast's global creative networks, we champion talent and influence visual literacy to help foster a more just, ethical and inclusive world. PIC OF THE DAY By Lena Modigh December 08, 2026 SEE ALL PICS OF THE DAY Best of Photovog",
+    "summary": "PhotoVogue Skip to main content Your All Access Pass GET THE APP PhotoVogue Connecting artists, community and commerce through Condé Nast's global creative networks, we champion talent and influence visual literacy to help foster a more just, ethical and inclusive world. PIC OF THE DAY By Courtney Cheatham December 09, 2026 SEE ALL PICS OF THE DAY Best of Ph",
     "tags": [
       "fashion",
       "editorial",
       "global"
     ],
-    "discovered_at": "2026-12-09T21:06:47Z",
+    "discovered_at": "2026-12-10T22:51:18Z",
     "fee_status": "unverified",
     "fee_evidence": null,
-    "last_verified": "2026-12-09T21:06:47Z",
+    "last_verified": "2026-12-10T22:51:18Z",
     "status": "review",
     "fingerprint": "5e6a15ab30455a08",
     "review_reasons": [

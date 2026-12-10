@@ -1,6 +1,6 @@
 [
   {
-    "id": "magnum-foundation-news-11",
+    "id": "magnum-foundation-news-12",
     "title": "Open Call: Fall 2026 New York City Fellowship",
     "organization": "Magnum Foundation",
     "category": "Open call",
@@ -20,13 +20,13 @@
       "reporting",
       "fellowship"
     ],
-    "discovered_at": "2026-12-09T21:06:45Z",
+    "discovered_at": "2026-12-10T22:51:13Z",
     "fee_status": "unverified",
     "fee_evidence": null,
-    "last_verified": "2026-12-09T21:06:47Z",
+    "last_verified": "2026-12-10T22:51:18Z",
     "status": "expired",
     "fingerprint": "dca71ec4ee87777b",
-    "archived_at": "2026-12-09T21:06:47Z"
+    "archived_at": "2026-12-10T22:51:18Z"
   },
   {
     "id": "women-photograph-grants",
@@ -49,13 +49,13 @@
       "project funding",
       "women"
     ],
-    "discovered_at": "2026-12-09T21:06:46Z",
+    "discovered_at": "2026-12-10T22:51:14Z",
     "fee_status": "confirmed-free",
     "fee_evidence": "FAQ: These grants are open to female, female-identifying, and non-binary documentary photographers of any nationality. There is no fee to apply. Applications must be submitted in English. There are no specific parameters on what is meant by \"emerging photographer",
-    "last_verified": "2026-12-09T21:06:47Z",
+    "last_verified": "2026-12-10T22:51:18Z",
     "status": "expired",
     "fingerprint": "0d025759aad4ab77",
-    "archived_at": "2026-12-09T21:06:47Z"
+    "archived_at": "2026-12-10T22:51:18Z"
   },
   {
     "id": "fstop-submissions",
