@@ -20,10 +20,10 @@
       "fellowship",
       "documentary"
     ],
-    "discovered_at": "2026-12-16T17:17:13Z",
+    "discovered_at": "2026-12-17T13:10:27Z",
     "fee_status": "unverified",
     "fee_evidence": null,
-    "last_verified": "2026-12-16T17:17:18Z",
+    "last_verified": "2026-12-17T13:10:32Z",
     "status": "review",
     "fingerprint": "29f2432ef8623b9f",
     "review_reasons": [
@@ -52,10 +52,10 @@
       "fellowship",
       "documentary"
     ],
-    "discovered_at": "2026-12-16T17:17:14Z",
+    "discovered_at": "2026-12-17T13:10:27Z",
     "fee_status": "confirmed-free",
     "fee_evidence": "llows will be selected by an international jury and announced at the CatchLight Visual Storytelling Summit in May 2026. Applications are free and open to all nationalities. More information at catchlight.io/global . From the project, “From the Ashes, I Rose.” ©",
-    "last_verified": "2026-12-16T17:17:18Z",
+    "last_verified": "2026-12-17T13:10:32Z",
     "status": "review",
     "fingerprint": "682666fe521ec533",
     "review_reasons": [
@@ -63,7 +63,39 @@
     ]
   },
   {
-    "id": "magnum-foundation-news-3",
+    "id": "magnum-foundation-news-0",
+    "title": "Magnum Foundation Featured at Mirar Distinto Festival in Veracruz, Mexico",
+    "organization": "Magnum Foundation",
+    "category": "Open call",
+    "location": "Varies by programme",
+    "geography": "International",
+    "deadline": null,
+    "rolling": false,
+    "eligibility": "Varies by programme; some calls are regional.",
+    "compensation": "Varies by programme.",
+    "copyright_terms": "Verify the current official call.",
+    "publication_costs": "Verify the current official call.",
+    "source_url": "https://www.magnumfoundation.org/news/mirar-distinto-festival",
+    "verification_url": "https://www.magnumfoundation.org/news/mirar-distinto-festival",
+    "summary": "Magnum Foundation Featured at Mirar Distinto Festival in Veracruz, Mexico — Magnum Foundation Expanding creativity and diversity in visual storytelling Magnum Foundation Featured at Mirar Distinto Festival in Veracruz, Mexico Fountain installation of image by Zumrad Mirzalieva in Zócalo de Veracruz. Photo courtesy of Mirar Distinto Festival. In November, Mag",
+    "tags": [
+      "documentary",
+      "reporting",
+      "fellowship"
+    ],
+    "discovered_at": "2026-12-17T13:10:29Z",
+    "fee_status": "unverified",
+    "fee_evidence": null,
+    "last_verified": "2026-12-17T13:10:32Z",
+    "status": "review",
+    "fingerprint": "f39fe407a784a593",
+    "review_reasons": [
+      "mandatory fee not conclusively ruled out",
+      "opening or deadline not confirmed"
+    ]
+  },
+  {
+    "id": "magnum-foundation-news-4",
     "title": "Magnum Foundation Grantees Shortlisted for Paris Photo–Aperture PhotoBook Awards",
     "organization": "Magnum Foundation",
     "category": "Open call",
@@ -83,10 +115,10 @@
       "reporting",
       "fellowship"
     ],
-    "discovered_at": "2026-12-16T17:17:15Z",
+    "discovered_at": "2026-12-17T13:10:29Z",
     "fee_status": "unverified",
     "fee_evidence": null,
-    "last_verified": "2026-12-16T17:17:18Z",
+    "last_verified": "2026-12-17T13:10:32Z",
     "status": "review",
     "fingerprint": "b8c708b5a984e1a6",
     "review_reasons": [
@@ -95,7 +127,7 @@
     ]
   },
   {
-    "id": "magnum-foundation-news-7",
+    "id": "magnum-foundation-news-8",
     "title": "Announcing the 2026 Counter Histories: Puerto Rico Fellows",
     "organization": "Magnum Foundation",
     "category": "Open call",
@@ -115,10 +147,10 @@
       "reporting",
       "fellowship"
     ],
-    "discovered_at": "2026-12-16T17:17:15Z",
+    "discovered_at": "2026-12-17T13:10:29Z",
     "fee_status": "unverified",
     "fee_evidence": null,
-    "last_verified": "2026-12-16T17:17:18Z",
+    "last_verified": "2026-12-17T13:10:32Z",
     "status": "review",
     "fingerprint": "abb5be2c0b7e381b",
     "review_reasons": [
@@ -127,7 +159,7 @@
     ]
   },
   {
-    "id": "magnum-foundation-news-9",
+    "id": "magnum-foundation-news-10",
     "title": "Announcing the 2026 Inge Morath Award",
     "organization": "Magnum Foundation",
     "category": "Open call",
@@ -147,10 +179,10 @@
       "reporting",
       "fellowship"
     ],
-    "discovered_at": "2026-12-16T17:17:16Z",
+    "discovered_at": "2026-12-17T13:10:29Z",
     "fee_status": "unverified",
     "fee_evidence": null,
-    "last_verified": "2026-12-16T17:17:18Z",
+    "last_verified": "2026-12-17T13:10:32Z",
     "status": "review",
     "fingerprint": "3a441120adada2e1",
     "review_reasons": [
@@ -159,7 +191,7 @@
     ]
   },
   {
-    "id": "magnum-foundation-news-10",
+    "id": "magnum-foundation-news-11",
     "title": "One World, One Game: Communities Celebrate the World Cup in NYC",
     "organization": "Magnum Foundation",
     "category": "Open call",
@@ -179,10 +211,10 @@
       "reporting",
       "fellowship"
     ],
-    "discovered_at": "2026-12-16T17:17:16Z",
+    "discovered_at": "2026-12-17T13:10:30Z",
     "fee_status": "unverified",
     "fee_evidence": null,
-    "last_verified": "2026-12-16T17:17:18Z",
+    "last_verified": "2026-12-17T13:10:32Z",
     "status": "review",
     "fingerprint": "c8921928dc1d9448",
     "review_reasons": [
@@ -191,7 +223,7 @@
     ]
   },
   {
-    "id": "magnum-foundation-news-11",
+    "id": "magnum-foundation-news-12",
     "title": "Magnum Foundation at the 2026 Rencontres d’Arles",
     "organization": "Magnum Foundation",
     "category": "Open call",
@@ -211,10 +243,10 @@
       "reporting",
       "fellowship"
     ],
-    "discovered_at": "2026-12-16T17:17:16Z",
+    "discovered_at": "2026-12-17T13:10:30Z",
     "fee_status": "unverified",
     "fee_evidence": null,
-    "last_verified": "2026-12-16T17:17:18Z",
+    "last_verified": "2026-12-17T13:10:32Z",
     "status": "review",
     "fingerprint": "dc1cb385e6d69be4",
     "review_reasons": [
@@ -223,7 +255,7 @@
     ]
   },
   {
-    "id": "magnum-foundation-news-16",
+    "id": "magnum-foundation-news-17",
     "title": "New Exhibition: “Living in Sanctuary” at Baxter St. at the Camera Club of New York",
     "organization": "Magnum Foundation",
     "category": "Open call",
@@ -243,10 +275,10 @@
       "reporting",
       "fellowship"
     ],
-    "discovered_at": "2026-12-16T17:17:17Z",
+    "discovered_at": "2026-12-17T13:10:31Z",
     "fee_status": "unverified",
     "fee_evidence": null,
-    "last_verified": "2026-12-16T17:17:18Z",
+    "last_verified": "2026-12-17T13:10:32Z",
     "status": "review",
     "fingerprint": "fe758766fc87b8b4",
     "review_reasons": [
@@ -269,16 +301,16 @@
     "publication_costs": "Verify the current call terms.",
     "source_url": "https://www.vogue.com/photovogue",
     "verification_url": "https://www.vogue.com/photovogue",
-    "summary": "PhotoVogue Skip to main content Your All Access Pass GET THE APP PhotoVogue Connecting artists, community and commerce through Condé Nast's global creative networks, we champion talent and influence visual literacy to help foster a more just, ethical and inclusive world. PIC OF THE DAY By Luis Rosales December 15, 2026 SEE ALL PICS OF THE DAY Best of Photovo",
+    "summary": "PhotoVogue Skip to main content Your All Access Pass GET THE APP PhotoVogue Connecting artists, community and commerce through Condé Nast's global creative networks, we champion talent and influence visual literacy to help foster a more just, ethical and inclusive world. PIC OF THE DAY By Jonah Hodari December 16, 2026 SEE ALL PICS OF THE DAY Best of Photovo",
     "tags": [
       "fashion",
       "editorial",
       "global"
     ],
-    "discovered_at": "2026-12-16T17:17:18Z",
+    "discovered_at": "2026-12-17T13:10:31Z",
     "fee_status": "unverified",
     "fee_evidence": null,
-    "last_verified": "2026-12-16T17:17:18Z",
+    "last_verified": "2026-12-17T13:10:32Z",
     "status": "review",
     "fingerprint": "5e6a15ab30455a08",
     "review_reasons": [
