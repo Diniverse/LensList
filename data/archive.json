@@ -20,13 +20,13 @@
       "reporting",
       "fellowship"
     ],
-    "discovered_at": "2026-12-21T15:29:07Z",
+    "discovered_at": "2026-12-22T14:07:10Z",
     "fee_status": "unverified",
     "fee_evidence": null,
-    "last_verified": "2026-12-21T15:29:08Z",
+    "last_verified": "2026-12-22T14:07:11Z",
     "status": "expired",
     "fingerprint": "dca71ec4ee87777b",
-    "archived_at": "2026-12-21T15:29:08Z"
+    "archived_at": "2026-12-22T14:07:11Z"
   },
   {
     "id": "women-photograph-grants",
@@ -49,13 +49,13 @@
       "project funding",
       "women"
     ],
-    "discovered_at": "2026-12-21T15:29:07Z",
+    "discovered_at": "2026-12-22T14:07:11Z",
     "fee_status": "confirmed-free",
     "fee_evidence": "FAQ: These grants are open to female, female-identifying, and non-binary documentary photographers of any nationality. There is no fee to apply. Applications must be submitted in English. There are no specific parameters on what is meant by \"emerging photographer",
-    "last_verified": "2026-12-21T15:29:08Z",
+    "last_verified": "2026-12-22T14:07:11Z",
     "status": "expired",
     "fingerprint": "0d025759aad4ab77",
-    "archived_at": "2026-12-21T15:29:08Z"
+    "archived_at": "2026-12-22T14:07:11Z"
   },
   {
     "id": "fstop-submissions",
