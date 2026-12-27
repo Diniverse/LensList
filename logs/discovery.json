@@ -1,12 +1,7 @@
 {
-  "checked_at": "2026-12-26T13:10:47Z",
+  "checked_at": "2026-12-27T13:23:27Z",
   "sources_total": 5,
-  "sources_successful": 4,
-  "candidates_found": 12,
-  "errors": [
-    {
-      "source": "fstop-submissions",
-      "error": "HTTPError: 429 Client Error: Too Many Requests for url: https://www.fstopmagazine.com/submissions.html"
-    }
-  ]
+  "sources_successful": 5,
+  "candidates_found": 13,
+  "errors": []
 }
